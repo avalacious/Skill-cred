@@ -1,0 +1,34 @@
+SIMPLE SETUP - Just run npm run dev
+====================================
+
+STEP 1: Open Command Prompt
+- Press Windows + R
+- Type: cmd
+- Press Enter
+
+STEP 2: Go to your project folder
+- Type: cd "C:\path\to\your\project"
+- Press Enter
+
+STEP 3: Install dependencies (one time only)
+- Type: npm install
+- Press Enter and wait
+- Type: cd server && npm install && cd ..
+- Press Enter and wait
+- Type: cd client && npm install && cd ..
+- Press Enter and wait
+
+STEP 4: Start the app
+- Type: npm run dev
+- Press Enter
+
+STEP 5: Open browser
+- Go to: http://localhost:3000
+
+That's it! The app will work completely free.
+
+If you get errors:
+- Make sure Node.js is installed (download from nodejs.org)
+- Try running Command Prompt as Administrator
+- Make sure you're in the right folder
+

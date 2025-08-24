@@ -1,0 +1,59 @@
+QUICK START GUIDE - Quiz Question Creator
+==========================================
+
+If batch files aren't working, follow these simple steps:
+
+STEP 1: Open Command Prompt
+- Press Windows + R
+- Type: cmd
+- Press Enter
+
+STEP 2: Navigate to your project folder
+- Type: cd "C:\path\to\your\project"
+- Replace with your actual project path
+- Press Enter
+
+STEP 3: Check if Node.js is installed
+- Type: node --version
+- Press Enter
+- If you see a version number, continue
+- If not, download from https://nodejs.org/
+
+STEP 4: Install dependencies (run each command separately)
+- Type: npm install
+- Press Enter and wait
+- Type: cd server
+- Press Enter
+- Type: npm install
+- Press Enter and wait
+- Type: cd ..
+- Press Enter
+- Type: cd client
+- Press Enter
+- Type: npm install
+- Press Enter and wait
+- Type: cd ..
+- Press Enter
+
+STEP 5: Create environment file
+- Type: copy server\env.example server\.env
+- Press Enter
+
+STEP 6: Create uploads folder
+- Type: mkdir server\uploads
+- Press Enter
+
+STEP 7: Start the application
+- Type: npm run dev
+- Press Enter
+
+STEP 8: Open your browser
+- Go to: http://localhost:3000
+
+TROUBLESHOOTING:
+- If you get "command not found": Install Node.js
+- If npm fails: Try running Command Prompt as Administrator
+- If ports are busy: Close other applications using ports 3000/5000
+
+The app works completely free - no API keys needed!
+
